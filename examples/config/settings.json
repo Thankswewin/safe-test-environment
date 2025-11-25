@@ -1,0 +1,27 @@
+{
+  "app": {
+    "name": "Claude Code Test Environment",
+    "version": "1.0.0",
+    "description": "Safe environment for testing Claude Code capabilities"
+  },
+  "features": {
+    "file_operations": true,
+    "code_analysis": true,
+    "task_automation": true,
+    "web_search": true,
+    "bash_commands": true
+  },
+  "test_scenarios": [
+    "file_creation_and_editing",
+    "code_search_and_analysis",
+    "task_planning_and_execution",
+    "integration_with_external_apis",
+    "bash_command_execution",
+    "git_operations"
+  ],
+  "environment": {
+    "type": "codespaces",
+    "safe_mode": true,
+    "reset_on_rebuild": true
+  }
+}
